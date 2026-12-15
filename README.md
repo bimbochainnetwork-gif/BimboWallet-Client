@@ -1,5 +1,5 @@
 # BimboWallet Client — Official Android & Web Wallet (BMC)
-[![CodeQL](https://github.com)](https://github.com)
+[![CodeQL](https://github.com/bimbochainnetwork-gif/BimboWallet-Client/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/bimbochainnetwork-gif/BimboWallet-Client/actions/workflows/github-code-scanning/codeql)
 
 Official non-custodial wallet and mobile cloud mining client for **Bimbo Chain ($BMC)**.
 
