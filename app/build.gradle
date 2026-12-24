@@ -1,3 +1,4 @@
+
 plugins {
     id 'com.android.application'
     id 'org.jetbrains.kotlin.android'
@@ -5,12 +6,12 @@ plugins {
 
 android {
     namespace 'com.bimbochain.wallet'
-    compileSdk 36
+    compileSdk 34
 
     defaultConfig {
         applicationId "com.bimbochain.wallet"
         minSdk 23
-        targetSdk 35
+        targetSdk 34
         versionCode 1
         versionName "1.0"
     }
@@ -27,5 +28,6 @@ android {
 
 dependencies {
     implementation 'androidx.appcompat:appcompat:1.6.1'
-    implementation 'com.startapp:inapp-sdk:5.+'
+    implementation 'com.google.android.gms:play-services-ads-identifier:18.0.1'
+    implementation 'com.startapp:inapp-sdk:5.0.0'
 }
